@@ -1,82 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0a0f1c">
-<meta name="description" content="Nourelhoda Walid — Computer Science graduate, developer and digital creator in Alexandria, Egypt.">
-<title>Nourelhoda Walid — Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<canvas id="bg"></canvas><div class="glow" id="glow"></div><div class="progress" id="progress"></div>
-<header class="nav-wrap"><nav class="nav container">
-<a class="brand" href="#home"><span class="brand-mark">N.</span>Nourelhoda<span class="brand-dot">.</span></a>
-<button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
-<div class="nav-links" id="navLinks"><a href="#work">Work</a><a href="#about">About</a><a href="#toolkit">Toolkit</a><a href="#contact" class="nav-contact">Let's talk ↗</a></div>
-</nav></header>
-<main>
-<section class="hero container" id="home">
-<div class="hero-copy">
-<div class="eyebrow"><span class="pulse"></span>Open to opportunities · Alexandria, Egypt</div>
-<h1>I turn ideas into<br><span class="outline">things that</span> <span class="accent" id="typed">work</span><span class="caret">|</span></h1>
-<p class="hero-text">I'm <strong>Nourelhoda Walid</strong>, a Computer Science graduate who builds thoughtful software, interfaces and playful ideas.</p>
-<div class="hero-actions"><a class="btn primary" href="#work">Explore my work ↘</a><a class="btn ghost" href="#contact">Get in touch ↗</a></div>
-<div class="hero-stats"><div><b data-count="23">0</b><span>Projects</span></div><div><b data-count="22">0</b><span>Tools & languages</span></div><div><b data-count="3">0</b><span>Disciplines</span></div></div>
-</div>
-<div class="hero-art" id="heroArt">
-<div class="orbit o1"></div><div class="orbit o2"></div>
-<div class="core"><span>NW</span><small>Creative engineering</small></div>
-<div class="chip c1">Code ↗</div><div class="chip c2">Design ✳</div><div class="chip c3">Build ＋</div>
-</div>
-</section>
-<section class="ticker"><div class="ticker-track" id="ticker"></div></section>
-
-<section class="section container" id="work">
-<div class="section-heading"><h2>Selected <span class="accent">projects</span></h2><p>Twenty-three builds across code, AI, data, design and creative tech. Click any card for the full breakdown.</p></div>
-<div class="toolbar"><div class="filters" id="filters"></div><input id="search" type="search" placeholder="Search projects or tools…" aria-label="Search projects"></div>
-<div class="project-grid" id="projectGrid"></div>
-<button class="btn ghost more" id="more">Show all</button>
-<p class="empty" id="empty" hidden>No projects match that search. Try a different tool or clear the filter.</p>
-<p class="project-note">✳ Concept projects: replace descriptions, screenshots and repo links with your final work before applying.</p>
-</section>
-
-<section class="about-section" id="about"><div class="container about-layout">
-<div><h2>Curious by nature.<br><span class="accent">Builder by choice.</span></h2>
-<div class="about-stats"><div><b>Alexandria</b><span>Egypt</span></div><div><b>B.Sc. CS</b><span>Software industry & multimedia</span></div></div></div>
-<div class="about-copy"><p class="about-lead">I like the space where technology meets creativity, where a good idea becomes something people can use.</p>
-<p>I've explored software development, interface design, game development and visual communication. I enjoy learning new tools, breaking problems down, and bringing a clear point of view to every project.</p>
-<div class="timeline"><div><i></i><b>Learn</b><span>Pick up the right tool for the problem.</span></div><div><i></i><b>Design</b><span>Sketch flows and interfaces before coding.</span></div><div><i></i><b>Build</b><span>Ship clean, working prototypes.</span></div><div><i></i><b>Refine</b><span>Test, iterate and polish.</span></div></div></div>
-</div></section>
-
-<section class="section container" id="toolkit">
-<div class="section-heading"><h2>Tools I use <span class="accent">to make things</span></h2><p>Hover a skill to see where I've used it.</p></div>
-<div class="toolkit-grid" id="toolkitGrid"></div>
-</section>
-
-<section class="contact-section" id="contact"><div class="container contact-inner">
-<h2>Let's make <span class="accent">something matter.</span></h2>
-<p>Have an opportunity, a collaboration or an interesting problem? Pick whichever way suits you.</p>
-<div class="contact-grid">
-<a class="contact-card" href="mailto:no7walid@gmail.com"><span>✉</span><b>Email</b><em>no7walid@gmail.com</em></a>
-<a class="contact-card" href="tel:+201021333871"><span>☎</span><b>Phone</b><em>01021333871</em></a>
-<a class="contact-card" href="https://www.linkedin.com/in/nour-walid-203615w/" target="_blank" rel="noreferrer"><span>in</span><b>LinkedIn</b><em>nour-walid-203615w</em></a>
-<a class="contact-card" href="https://github.com/Nourwalid21" target="_blank" rel="noreferrer"><span>⌥</span><b>GitHub</b><em>Nourwalid21</em></a>
-<a class="contact-card" href="https://www.google.com/maps/search/Alexandria,+Egypt" target="_blank" rel="noreferrer"><span>⌖</span><b>Location</b><em>Alexandria, Egypt</em></a>
-</div>
-<button class="btn primary" id="copyEmail">Copy email</button>
-</div></section>
-</main>
-<footer class="footer container"><span>© <span id="year"></span> Nourelhoda Walid</span><a href="#home">Back to top ↑</a></footer>
-<div class="toast" id="toast"></div>
-<div class="modal-backdrop" id="modal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
-<button class="modal-close" id="mClose" aria-label="Close">×</button>
-<div class="m-visual" id="mVisual"></div>
-<div class="eyebrow" id="mEyebrow"></div><h2 id="mTitle"></h2><p id="mDesc"></p>
-<h4>Key features</h4><ul id="mFeat"></ul>
-<div class="modal-details"><div><span>Stack</span><div class="tags" id="mTools"></div></div><div><span>Type</span><b id="mType"></b></div><div><span>What it shows</span><b id="mLearn"></b></div></div>
-<div class="modal-actions"><button class="btn ghost" id="mPrev">← Previous</button><button class="btn primary" id="mNext">Next →</button><a class="btn ghost" href="https://github.com/Nourwalid21" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-</div></div>
-<script src="script.js"></script>
-</body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090711"><meta name="description" content="Nourelhoda Walid — Unity and C# game developer. Explore Ultra Violet Shift, an arcade racing game built in Unity."><title>Nourelhoda Walid | Game Developer</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body><div class="noise"></div><header class="nav"><a class="logo" href="#top">NW<span>.</span></a><nav><a href="#project">Featured Game</a><a href="#systems">What I Built</a><a href="#about">About</a><a class="nav-cta" href="#contact">Contact ↗</a></nav></header>
+<main id="top"><section class="hero"><div class="hero-copy"><p class="eyebrow"><i></i> INDEPENDENT GAME DEVELOPER · ALEXANDRIA, EGYPT</p><h1>Building worlds.<br><span>Making them move.</span></h1><p class="intro">I'm Nourelhoda — a Computer Science graduate and Unity developer focused on gameplay programming, interactive systems, and 3D game experiences.</p><div class="actions"><a class="button primary" href="#project">Explore my work <b>↓</b></a><a class="button secondary" href="mailto:no7walid@gmail.com">Get in touch ↗</a></div><div class="hero-meta"><span>UNITY</span><span>C#</span><span>GAMEPLAY SYSTEMS</span><span>3D</span></div></div><div class="hero-art"><div class="ring ring-a"></div><div class="ring ring-b"></div><div class="hero-orb"><span>UV</span><small>SHIFT</small></div><div class="floating-tag tag-one">01 / RACING</div><div class="floating-tag tag-two">UNITY + C#</div><div class="floating-tag tag-three">ARCADE</div></div><div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div></section>
+<section class="featured section" id="project"><div class="section-top"><p class="eyebrow">01 — FEATURED PROJECT</p><span class="status">PERSONAL PROJECT</span></div><div class="feature-heading"><div><h2>Ultra Violet <em>Shift</em></h2><p class="subtitle">A single-player arcade racing game built with Unity and C#.</p></div><div class="project-stamp">UVS<br><small>2026</small></div></div>
+<div class="feature-layout"><div class="feature-main"><div class="screen-frame"><div class="screen-top"><span>ULTRA VIOLET SHIFT</span><span>GAMEPLAY / UNITY EDITOR</span></div><div class="screen-art"><div class="track-lines"></div><div class="car car-a"></div><div class="car car-b"></div><div class="car car-c"></div><div class="screen-title">RACE<br><b>YOUR LINE.</b></div><span class="screen-caption">SCREENSHOT GALLERY COMING SOON</span></div></div><div class="gallery-grid"><div class="gallery-tile"><span>01</span><b>Vehicle selection</b><small>6 selectable car models</small></div><div class="gallery-tile"><span>02</span><b>Track environments</b><small>Custom-designed circuits</small></div><div class="gallery-tile"><span>03</span><b>Race gameplay</b><small>Lap and speed UI</small></div></div></div>
+<div class="feature-copy"><p class="eyebrow">THE CONCEPT</p><p>Choose a car, take the grid, and race AI-controlled opponents to complete the required laps first. Difficulty changes the race length and challenge, turning a simple arcade loop into a progressively tougher competition.</p><div class="facts"><div><b>6</b><span>Car models</span></div><div><b>3</b><span>Difficulty levels</span></div><div><b>1 / 3 / 5</b><span>Laps by difficulty</span></div></div><h3>Game details</h3><ul><li>Single-player arcade racing for PC</li><li>Arrow-key driving controls</li><li>Race countdown and simultaneous start</li><li>Easy, Normal, and Hard modes</li><li>Engine audio responds to movement and speed</li><li>Unity Terrain and ProBuilder; custom track designs for Easy and Normal</li></ul><div class="stack"><span>UNITY</span><span>C#</span><span>UNITY TERRAIN</span><span>PROBUILDER</span></div></div></div></section>
+<section class="systems section" id="systems"><p class="eyebrow">02 — MY CONTRIBUTION</p><h2>Systems I <em>implemented.</em></h2><p class="section-lead">The work behind the driving experience — from how the car feels to how a race progresses.</p><div class="system-grid"><article><span class="system-no">01</span><h3>Vehicle movement</h3><p>Implemented the player car's movement and driving physics, including acceleration, braking, and steering.</p><b>PLAYER CONTROL</b></article><article><span class="system-no">02</span><h3>AI opponents</h3><p>Built opponent behaviour using a combination of custom-coded logic and existing Unity systems/assets.</p><b>GAME AI</b></article><article><span class="system-no">03</span><h3>Race progression</h3><p>Implemented lap tracking, checkpoints, race countdown, and the progression needed to determine race completion.</p><b>GAME FLOW</b></article><article><span class="system-no">04</span><h3>Difficulty</h3><p>Created Easy, Normal, and Hard race configurations with 1, 3, and 5 laps respectively.</p><b>GAME BALANCING</b></article><article><span class="system-no">05</span><h3>Vehicle selection</h3><p>Created the car selection flow for six available vehicle models, with colour selection.</p><b>PLAYER CHOICE</b></article><article><span class="system-no">06</span><h3>UI, menus & audio</h3><p>Implemented the user interface and menus, plus sound behaviour including engine audio tied to car movement.</p><b>PLAYER EXPERIENCE</b></article></div></section>
+<section class="process section"><div class="process-inner"><p class="eyebrow">03 — DESIGN & BUILD</p><h2>From track layout<br>to <em>race day.</em></h2><p>Ultra Violet Shift combines manually designed tracks for Easy and Normal modes with a pre-built track for Hard mode. Its visual direction is intentionally arcade-like: clear, colourful, and built around the feeling of speed.</p><div class="process-tags"><span>UNITY TERRAIN</span><span>PROBUILDER</span><span>TRACK DESIGN</span><span>GAME UI</span><span>AUDIO</span></div></div><div class="process-visual"><div class="road"></div><div class="road-glow"></div><div class="road-label">FIND YOUR LINE<span>↗</span></div></div></section>
+<section class="about section" id="about"><p class="eyebrow">04 — ABOUT ME</p><div class="about-grid"><h2>Creative thinking.<br><em>Technical execution.</em></h2><div><p>I'm a Computer Science graduate from Alexandria University (Software Industry & Multimedia). I enjoy building interactive experiences where programming and visual design meet.</p><p>My game development work is independent and hands-on: I take projects from concept through gameplay logic, interface implementation, level design, and iteration.</p><div class="about-skills"><span>Unity</span><span>C#</span><span>Gameplay Programming</span><span>Game AI</span><span>UI / UX</span><span>3D Environments</span><span>Git & GitHub</span></div></div></div></section>
+<section class="next section"><p class="eyebrow">05 — MORE PROJECTS</p><h2>More worlds are <em>in progress.</em></h2><p>I'm preparing dedicated breakdowns for my other independent games. They'll be added here with their own screenshots, mechanics, and technical details.</p><div class="next-list"><span>02 / Pokémon-inspired game</span><span>03 / Fruit matching game</span><span>04 / Browser arcade game</span></div></section>
+<section class="contact section" id="contact"><p class="eyebrow">LET'S CONNECT</p><h2>Have a game to <em>build?</em></h2><p>I'm interested in junior Unity developer opportunities and collaborative game projects.</p><a class="button primary" href="mailto:no7walid@gmail.com">no7walid@gmail.com ↗</a><div class="socials"><a href="https://github.com/Nourwalid21" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><span>ALEXANDRIA, EGYPT</span></div></section></main><footer>© <span id="year"></span> NOURELHODA WALID <span>GAME DEVELOPER PORTFOLIO</span></footer><script src="script.js"></script></body></html>
